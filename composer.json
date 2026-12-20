@@ -21,18 +21,18 @@
         "psr-7 shapes",
         "http factories"
     ],
-    "time": "2026-07-11",
+    "time": "2026-12-19",
     "repositories": [],
     "require": {
         "php": "^8.1",
-        "horde/exception": "^3 || dev-FRAMEWORK_6_0",
-        "horde/support": "^3 || dev-FRAMEWORK_6_0",
+        "horde/exception": "^3",
+        "horde/support": "^3",
         "psr/http-message": "^2",
         "psr/http-factory": "^1.0.2",
         "psr/http-client": "^1.0.3"
     },
     "require-dev": {
-        "horde/url": "^3 || dev-FRAMEWORK_6_0"
+        "horde/url": "^3"
     },
     "suggest": {
         "ext-curl": "*",
@@ -61,7 +61,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-FRAMEWORK_6_0": "3.x-dev"
+            "dev-FRAMEWORK_6_1": "3.x-dev"
         }
     }
 }
